@@ -1,0 +1,2390 @@
+[
+  {
+    "id": 3,
+    "name": "Xiaomi Redmi Note 13 Pro 256GB",
+    "slug": "xiaomi-redmi-note-13-pro",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Smartphones",
+    "brand": "Xiaomi",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 7,
+        "store": "Uzum Market",
+        "price": 3190000.0,
+        "currency": "UZS",
+        "external_url": "https://uzum.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.694410"
+      },
+      {
+        "id": 8,
+        "store": "MediaPark",
+        "price": 3320000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.695338"
+      },
+      {
+        "id": 9,
+        "store": "Olcha",
+        "price": 3450000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.696878"
+      }
+    ],
+    "best_price": 3190000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 3351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 3315000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 3315000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 3315000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 3337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 3337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 3312000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 3301000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 3301000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 3301000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 3290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 3265000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 3265000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 3287000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 3287000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 3287000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 3251000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 3251000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 3251000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 3240000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 3240000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 3215000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 3237000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 3237000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 3237000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 3226000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 3201000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 3201000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 3190000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 3190000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 3190000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Samsung Galaxy A55 128GB",
+    "slug": "samsung-galaxy-a55",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Smartphones",
+    "brand": "Samsung",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 22,
+        "store": "Olcha",
+        "price": 4590000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.719474"
+      },
+      {
+        "id": 23,
+        "store": "MediaPark",
+        "price": 4720000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.720227"
+      },
+      {
+        "id": 24,
+        "store": "Texnomart",
+        "price": 4850000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.721995"
+      }
+    ],
+    "best_price": 4590000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 4751000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 4715000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 4715000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 4715000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 4737000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 4737000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 4712000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 4701000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 4701000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 4701000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 4690000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 4665000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 4665000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 4687000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 4687000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 4687000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 4651000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 4651000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 4651000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 4640000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 4640000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 4615000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 4637000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 4637000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 4637000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 4626000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 4601000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 4601000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 4590000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 4590000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 4590000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Google Pixel 7 128GB",
+    "slug": "google-pixel-7",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Smartphones",
+    "brand": "Google",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 28,
+        "store": "Olcha",
+        "price": 5290000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.729138"
+      },
+      {
+        "id": 29,
+        "store": "MediaPark",
+        "price": 5420000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.729938"
+      },
+      {
+        "id": 30,
+        "store": "Texnomart",
+        "price": 5550000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.731391"
+      }
+    ],
+    "best_price": 5290000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 5451000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 5415000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 5415000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 5415000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 5437000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 5437000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 5412000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 5401000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 5401000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 5401000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 5390000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 5365000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 5365000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 5387000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 5387000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 5387000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 5351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 5351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 5351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 5340000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 5340000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 5315000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 5337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 5337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 5337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 5326000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 5301000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 5301000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 5290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 5290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 5290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Lenovo IdeaPad Slim 3",
+    "slug": "lenovo-ideapad-slim-3",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Laptops",
+    "brand": "Lenovo",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 16,
+        "store": "MediaPark",
+        "price": 6290000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.709885"
+      },
+      {
+        "id": 17,
+        "store": "Olcha",
+        "price": 6420000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.710631"
+      },
+      {
+        "id": 18,
+        "store": "Texnomart",
+        "price": 6550000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.712206"
+      }
+    ],
+    "best_price": 6290000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 6451000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 6415000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 6415000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 6415000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 6437000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 6437000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 6412000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 6401000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 6401000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 6401000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 6390000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 6365000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 6365000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 6387000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 6387000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 6387000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 6351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 6351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 6351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 6340000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 6340000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 6315000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 6337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 6337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 6337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 6326000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 6301000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 6301000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 6290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 6290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 6290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Google Pixel 8 128GB",
+    "slug": "google-pixel-8",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Smartphones",
+    "brand": "Google",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 19,
+        "store": "Olcha",
+        "price": 6890000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.714861"
+      },
+      {
+        "id": 20,
+        "store": "MediaPark",
+        "price": 7020000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.715568"
+      },
+      {
+        "id": 21,
+        "store": "Texnomart",
+        "price": 7150000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.716967"
+      }
+    ],
+    "best_price": 6890000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 7051000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 7015000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 7015000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 7015000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 7037000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 7037000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 7012000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 7001000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 7001000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 7001000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 6990000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 6965000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 6965000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 6987000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 6987000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 6987000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 6951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 6951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 6951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 6940000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 6940000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 6915000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 6937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 6937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 6937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 6926000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 6901000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 6901000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 6890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 6890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 6890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Samsung Galaxy S23 256GB",
+    "slug": "samsung-galaxy-s23",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Smartphones",
+    "brand": "Samsung",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 31,
+        "store": "Olcha",
+        "price": 7290000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.734044"
+      },
+      {
+        "id": 32,
+        "store": "MediaPark",
+        "price": 7420000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.734847"
+      },
+      {
+        "id": 33,
+        "store": "Texnomart",
+        "price": 7550000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.736439"
+      }
+    ],
+    "best_price": 7290000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 7451000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 7415000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 7415000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 7415000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 7437000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 7437000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 7412000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 7401000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 7401000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 7401000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 7390000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 7365000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 7365000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 7387000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 7387000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 7387000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 7351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 7351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 7351000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 7340000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 7340000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 7315000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 7337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 7337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 7337000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 7326000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 7301000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 7301000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 7290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 7290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 7290000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "ASUS Vivobook 15",
+    "slug": "asus-vivobook-15",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Laptops",
+    "brand": "ASUS",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 13,
+        "store": "Texnomart",
+        "price": 7490000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.704702"
+      },
+      {
+        "id": 14,
+        "store": "MediaPark",
+        "price": 7620000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.705532"
+      },
+      {
+        "id": 15,
+        "store": "Olcha",
+        "price": 7750000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.707255"
+      }
+    ],
+    "best_price": 7490000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 7651000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 7615000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 7615000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 7615000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 7637000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 7637000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 7612000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 7601000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 7601000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 7601000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 7590000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 7565000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 7565000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 7587000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 7587000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 7587000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 7551000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 7551000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 7551000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 7540000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 7540000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 7515000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 7537000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 7537000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 7537000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 7526000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 7501000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 7501000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 7490000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 7490000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 7490000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Apple iPhone 14 Plus 128GB",
+    "slug": "apple-iphone-14-plus",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Smartphones",
+    "brand": "Apple",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 25,
+        "store": "Olcha",
+        "price": 7890000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.724490"
+      },
+      {
+        "id": 26,
+        "store": "MediaPark",
+        "price": 8020000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.725255"
+      },
+      {
+        "id": 27,
+        "store": "Texnomart",
+        "price": 8150000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.726652"
+      }
+    ],
+    "best_price": 7890000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 8051000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 8015000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 8015000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 8015000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 8037000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 8037000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 8012000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 8001000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 8001000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 8001000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 7990000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 7965000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 7965000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 7987000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 7987000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 7987000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 7951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 7951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 7951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 7940000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 7940000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 7915000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 7937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 7937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 7937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 7926000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 7901000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 7901000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 7890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 7890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 7890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24 256GB",
+    "slug": "samsung-galaxy-s24-256gb",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Smartphones",
+    "brand": "Samsung",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 4,
+        "store": "MediaPark",
+        "price": 8450000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.689291"
+      },
+      {
+        "id": 5,
+        "store": "Olcha",
+        "price": 8580000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.690071"
+      },
+      {
+        "id": 6,
+        "store": "Texnomart",
+        "price": 8710000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.691699"
+      }
+    ],
+    "best_price": 8450000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 8611000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 8575000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 8575000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 8575000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 8597000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 8597000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 8572000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 8561000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 8561000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 8561000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 8550000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 8525000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 8525000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 8547000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 8547000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 8547000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 8511000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 8511000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 8511000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 8500000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 8500000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 8475000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 8497000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 8497000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 8497000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 8486000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 8461000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 8461000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 8450000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 8450000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 8450000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "name": "Apple iPhone 15 128GB",
+    "slug": "apple-iphone-15-128gb",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Smartphones",
+    "brand": "Apple",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 1,
+        "store": "Texnomart",
+        "price": 9890000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.682579"
+      },
+      {
+        "id": 2,
+        "store": "MediaPark",
+        "price": 10020000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.683867"
+      },
+      {
+        "id": 3,
+        "store": "Olcha",
+        "price": 10150000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.686545"
+      }
+    ],
+    "best_price": 9890000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 10051000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 10015000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 10015000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 10015000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 10037000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 10037000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 10012000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 10001000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 10001000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 10001000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 9990000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 9965000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 9965000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 9987000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 9987000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 9987000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 9951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 9951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 9951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 9940000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 9940000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 9915000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 9937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 9937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 9937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 9926000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 9901000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 9901000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 9890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 9890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 9890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "MacBook Air M2 13-inch 256GB",
+    "slug": "macbook-air-m2",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Laptops",
+    "brand": "Apple",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 34,
+        "store": "Olcha",
+        "price": 12690000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.739091"
+      },
+      {
+        "id": 35,
+        "store": "MediaPark",
+        "price": 12820000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.739868"
+      },
+      {
+        "id": 36,
+        "store": "Texnomart",
+        "price": 12950000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.741333"
+      }
+    ],
+    "best_price": 12690000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 12851000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 12815000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 12815000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 12815000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 12837000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 12837000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 12812000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 12801000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 12801000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 12801000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 12790000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 12765000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 12765000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 12787000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 12787000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 12787000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 12751000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 12751000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 12751000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 12740000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 12740000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 12715000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 12737000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 12737000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 12737000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 12726000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 12701000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 12701000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 12690000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 12690000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 12690000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "MacBook Air M3 13-inch",
+    "slug": "macbook-air-m3-13",
+    "description": "MVP katalogidagi namunaviy mahsulot yozuvi. Narxlar demo seed ma’lumotidir.",
+    "image_url": "",
+    "is_active": true,
+    "category": "Laptops",
+    "brand": "Apple",
+    "specs": "{}",
+    "offers": [
+      {
+        "id": 10,
+        "store": "Olcha",
+        "price": 15790000.0,
+        "currency": "UZS",
+        "external_url": "https://olcha.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.699583"
+      },
+      {
+        "id": 11,
+        "store": "MediaPark",
+        "price": 15920000.0,
+        "currency": "UZS",
+        "external_url": "https://mediapark.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.700379"
+      },
+      {
+        "id": 12,
+        "store": "Texnomart",
+        "price": 16050000.0,
+        "currency": "UZS",
+        "external_url": "https://texnomart.uz/",
+        "availability": "UNKNOWN",
+        "last_checked_at": "2026-12-02T17:09:18.701970"
+      }
+    ],
+    "best_price": 15790000.0,
+    "offer_count": 3,
+    "price_history": [
+      {
+        "price": 15951000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-02"
+      },
+      {
+        "price": 15915000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-03"
+      },
+      {
+        "price": 15915000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-04"
+      },
+      {
+        "price": 15915000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-05"
+      },
+      {
+        "price": 15937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-06"
+      },
+      {
+        "price": 15937000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-07"
+      },
+      {
+        "price": 15912000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-08"
+      },
+      {
+        "price": 15901000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-09"
+      },
+      {
+        "price": 15901000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-10"
+      },
+      {
+        "price": 15901000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-11"
+      },
+      {
+        "price": 15890000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-12"
+      },
+      {
+        "price": 15865000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-13"
+      },
+      {
+        "price": 15865000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-14"
+      },
+      {
+        "price": 15887000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-15"
+      },
+      {
+        "price": 15887000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-16"
+      },
+      {
+        "price": 15887000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-17"
+      },
+      {
+        "price": 15851000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-18"
+      },
+      {
+        "price": 15851000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-19"
+      },
+      {
+        "price": 15851000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-20"
+      },
+      {
+        "price": 15840000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-21"
+      },
+      {
+        "price": 15840000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-22"
+      },
+      {
+        "price": 15815000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-23"
+      },
+      {
+        "price": 15837000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-24"
+      },
+      {
+        "price": 15837000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-25"
+      },
+      {
+        "price": 15837000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-26"
+      },
+      {
+        "price": 15826000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-27"
+      },
+      {
+        "price": 15801000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-28"
+      },
+      {
+        "price": 15801000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-29"
+      },
+      {
+        "price": 15790000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-11-30"
+      },
+      {
+        "price": 15790000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-01"
+      },
+      {
+        "price": 15790000.0,
+        "currency": "UZS",
+        "recorded_at": "2026-12-02"
+      }
+    ]
+  }
+]

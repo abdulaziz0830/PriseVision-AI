@@ -1,0 +1,41 @@
+@use 'tokens' as *;
+
+// Keyboard-accessible focus ring meeting WCAG 2.2 focus visibility guidelines
+@mixin focus-ring($color: $color-secondary) {
+  &:focus-visible {
+    outline: $border-width-medium solid $color;
+    outline-offset: 2px;
+  }
+}
+
+// Responsive mobile-first breakpoint helper
+@mixin respond-above($breakpoint) {
+  @media (min-width: $breakpoint) {
+    @content;
+  }
+}
+
+@mixin respond-below($breakpoint) {
+  @media (max-width: ($breakpoint - 0.02px)) {
+    @content;
+  }
+}
+
+// Tabular numeric alignment for prices (UZS), percentages, and SKU metrics
+@mixin tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+// Screen-reader-only utility
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -1,0 +1,59 @@
+@use 'index' as *;
+
+.nr-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  border-radius: $radius-pill;
+  border: $border-width-thin solid transparent;
+  font-weight: $font-weight-semibold;
+  line-height: 1;
+  white-space: nowrap;
+
+  &--sm {
+    padding: $space-1 $space-2;
+    font-size: $font-size-xs;
+  }
+
+  &--md {
+    padding: $space-2 $space-3;
+    font-size: $font-size-xs;
+  }
+
+  &__dot {
+    width: 6px;
+    height: 6px;
+    border-radius: $radius-pill;
+    background-color: currentColor;
+  }
+
+  &--primary {
+    background-color: $color-primary-tint;
+    border-color: $color-soft-sage;
+    color: $color-primary;
+  }
+
+  &--secondary {
+    background-color: $color-secondary-tint;
+    border-color: rgba(13, 168, 93, 0.3);
+    color: $color-primary;
+  }
+
+  &--accent {
+    background-color: $color-accent-tint;
+    border-color: rgba(67, 196, 15, 0.35);
+    color: $color-primary;
+  }
+
+  &--neutral {
+    background-color: $color-surface-muted;
+    border-color: $color-light-gray;
+    color: $color-text-secondary;
+  }
+
+  &--error {
+    background-color: $color-error-tint;
+    border-color: rgba(198, 15, 14, 0.25);
+    color: $color-error;
+  }
+}

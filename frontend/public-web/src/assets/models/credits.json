@@ -1,0 +1,47 @@
+{
+  "apple-iphone-15-128gb": {
+    "author": "Ka Kit Pang",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_15.jpeg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "samsung-galaxy-s24-256gb": {
+    "author": "C.Stadler/Bwag",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "google-pixel-8": {
+    "author": "Syced",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_8%2C_shown_in_Shibuya_Stream_2.jpg",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "samsung-galaxy-a55": {
+    "author": "Captainmorlypogi1959",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A55_5G_2024.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "samsung-galaxy-s23": {
+    "author": "Hajoon0102",
+    "source": "https://commons.wikimedia.org/wiki/File:Galaxy_S23.png",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "asus-vivobook-15": {
+    "source": "https://commons.wikimedia.org/wiki/File:Asus_Vivobook_15.jpg",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "LeopardWin"
+  },
+  "macbook-air-m2": {
+    "source": "https://commons.wikimedia.org/wiki/File:M2_Macbook_Air_Midnight_model_-_1.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "KKPCW（Kyu3）"
+  },
+  "apple-iphone-14-plus": {
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_14_Plus_20240225.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "メイド理世"
+  },
+  "macbook-air-m3-13": {
+    "source": "https://commons.wikimedia.org/wiki/File:Hardware_PXL_20240701_181416002_(53829190029).jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0",
+    "author": "Thomas Amberg"
+  }
+}

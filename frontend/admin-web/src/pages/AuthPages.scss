@@ -1,0 +1,308 @@
+@use 'index' as *;
+
+.nr-lang {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  background: $color-white;
+  border: $border-width-thin solid $color-light-gray;
+  border-radius: $radius-pill;
+
+  &__btn {
+    min-width: 40px;
+    height: 28px;
+    padding: 0 $space-3;
+    border: 0;
+    border-radius: $radius-pill;
+    background: transparent;
+    color: $color-text-secondary;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    cursor: pointer;
+    transition: background-color $transition-fast, color $transition-fast;
+
+    &:hover {
+      background: $color-primary-tint;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 1px;
+    }
+
+    &--active {
+      background: $color-primary;
+      color: $color-text-inverse;
+
+      &:hover {
+        background: $color-primary-hover;
+      }
+    }
+  }
+}
+
+.nr-auth {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $space-12 $space-4 $space-8;
+  background-color: $color-light-gray;
+
+  &__lang {
+    position: absolute;
+    top: $space-4;
+    right: $space-4;
+  }
+
+  &__card {
+    width: 100%;
+    max-width: 420px;
+    background-color: $color-white;
+    display: flex;
+    flex-direction: column;
+    gap: $space-6;
+
+    &--wide {
+      max-width: 520px;
+    }
+  }
+
+  // 44px touch-friendly controls inside the auth screens
+  .nr-field__input {
+    height: 44px;
+    font-size: $font-size-md;
+  }
+
+  .nr-btn {
+    min-height: 44px;
+  }
+
+  &__brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-2;
+    text-align: center;
+  }
+
+  &__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-1;
+    margin-top: $space-2;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    letter-spacing: 0.08em;
+    color: $color-primary;
+  }
+
+  &__title {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-semibold;
+    line-height: $line-height-tight;
+    color: $color-text-main;
+  }
+
+  &__subtitle {
+    font-size: $font-size-sm;
+    color: $color-text-secondary;
+    line-height: $line-height-snug;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: $radius-sm;
+    background: transparent;
+    color: $color-text-muted;
+    cursor: pointer;
+
+    &:hover {
+      color: $color-primary;
+      background: $color-primary-tint;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+    }
+  }
+
+  &__error {
+    padding: $space-3;
+    border-radius: $radius-md;
+    background: $color-error-tint;
+    color: $color-error;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+  }
+
+  &__secure {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-1;
+    font-size: $font-size-xs;
+    color: $color-text-muted;
+    text-align: center;
+  }
+
+  &__setup {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__step {
+    margin-top: $space-2;
+    font-size: $font-size-md;
+    font-weight: $font-weight-semibold;
+    color: $color-text-main;
+  }
+
+  &__hint {
+    font-size: $font-size-xs;
+    color: $color-text-muted;
+    line-height: $line-height-snug;
+  }
+
+  &__qr {
+    align-self: center;
+    padding: $space-2;
+    background: $color-white;
+    border: $border-width-thin solid $color-light-gray;
+    border-radius: $radius-lg;
+    line-height: 0;
+  }
+
+  &__secret {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+  }
+
+  &__secret-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-3;
+    padding: $space-2 $space-3;
+    background: $color-surface-subtle;
+    border: $border-width-thin solid $color-light-gray;
+    border-radius: $radius-md;
+
+    code {
+      font-size: $font-size-sm;
+      word-break: break-all;
+    }
+  }
+
+  &__codes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: $space-2;
+    margin: 0;
+    padding: $space-3;
+    list-style: none;
+    background: $color-surface-subtle;
+    border: $border-width-thin solid $color-light-gray;
+    border-radius: $radius-md;
+    font-size: $font-size-sm;
+    text-align: center;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-2;
+  }
+
+  &__check {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    font-size: $font-size-sm;
+    color: $color-text-main;
+    cursor: pointer;
+
+    input {
+      width: 18px;
+      height: 18px;
+      accent-color: $color-primary;
+    }
+  }
+
+  &__code-input .nr-field__input {
+    letter-spacing: 0.2em;
+    font-family: $font-family-mono;
+  }
+
+  &__setup-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-3;
+    padding: $space-6 0;
+    font-size: $font-size-sm;
+    color: $color-text-secondary;
+  }
+
+  &__spinner {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 3px solid $color-soft-sage-muted;
+    border-top-color: $color-primary;
+    animation: nr-auth-spin 0.8s linear infinite;
+  }
+
+  &__links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__link {
+    border: 0;
+    background: transparent;
+    color: $color-primary;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    &:hover {
+      color: $color-primary-hover;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+  }
+}
+
+@keyframes nr-auth-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 480px) {
+  .nr-auth__card {
+    padding: $space-5;
+  }
+}

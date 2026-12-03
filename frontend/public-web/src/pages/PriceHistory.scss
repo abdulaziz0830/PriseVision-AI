@@ -1,0 +1,30 @@
+.price-history{border:1px solid #dce7e1;border-radius:20px;padding:clamp(16px,3vw,34px);background:white;box-shadow:0 6px 26px #12392409;font-variant-numeric:tabular-nums}.price-history header,.price-history footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.price-history header > div {
+  display: inline-flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.price-history header button {
+  appearance: none;
+  border: 1px solid #cdded4;
+  border-radius: 999px;
+  background: #f4f8f5;
+  color: #385647;
+  padding: 7px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+.price-history header button:hover {
+  background: #e3efe7;
+}
+.price-history header button[aria-pressed=true] {
+  background: #14563f;
+  border-color: #14563f;
+  color: white;
+}
+.price-history header button:focus-visible {
+  outline: 2px solid #14563f;
+  outline-offset: 2px;
+}
+.history-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 12px}.history-metrics small,.history-metrics b{display:block}.history-metrics small,.price-history footer span{color:#587163}.history-metrics b{font-size:clamp(16px,2vw,26px)}.history-plot svg{width:100%;display:block}.history-plot text{font:13px sans-serif;fill:#50645a}.price-history input{width:100%;accent-color:#08794f;margin-top:14px}.price-history footer{font-size:.93rem}.price-history output{background:#edf7f1;padding:6px 10px;border-radius:6px}@media(max-width:600px){.history-plot{overflow:auto}.history-plot svg{min-width:420px}.history-metrics{gap:5px}.history-metrics b{font-size:14px}}
+

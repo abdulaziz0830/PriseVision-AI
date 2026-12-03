@@ -1,0 +1,1 @@
+export const ROUTE_PATHS = { HOME: '/', CATALOG: '/catalog', COMPARE: '/compare', PRODUCT: '/products/:id', FAVORITES: '/favorites', ALERTS: '/alerts', NOTIFICATIONS: '/notifications', DASHBOARD: '/dashboard', LOGIN: '/login', REGISTER: '/register', NOT_FOUND: '*' } as const;

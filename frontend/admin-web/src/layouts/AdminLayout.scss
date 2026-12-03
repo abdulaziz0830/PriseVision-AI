@@ -1,0 +1,195 @@
+@use 'index' as *;
+
+.nr-admin-layout {
+  min-height: 100vh;
+  display: flex;
+  background-color: $color-surface-subtle;
+
+  &__sidebar {
+    position: fixed;
+    inset-block: 0;
+    left: 0;
+    z-index: $z-drawer;
+    width: $sidebar-width-admin;
+    background-color: $color-white;
+    border-right: $border-width-thin solid $color-light-gray;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(-100%);
+    transition:
+      width $transition-base,
+      transform $transition-base;
+
+    &--mobile-open {
+      transform: translateX(0);
+    }
+
+    @include respond-above($breakpoint-lg) {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      transform: translateX(0);
+      flex-shrink: 0;
+    }
+
+    &--collapsed {
+      @include respond-above($breakpoint-lg) {
+        width: $sidebar-width-admin-collapsed;
+      }
+    }
+  }
+
+  &__backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: ($z-drawer - 1);
+    background-color: rgba(23, 23, 23, 0.35);
+
+    @include respond-above($breakpoint-lg) {
+      display: none;
+    }
+  }
+
+  &__sidebar-head {
+    height: $header-height-admin;
+    padding-inline: $space-4;
+    border-bottom: $border-width-thin solid $color-light-gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+  }
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-3;
+    overflow: hidden;
+  }
+
+  &__brand-title {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-bold;
+    color: $color-primary;
+    white-space: nowrap;
+  }
+
+  &__nav {
+    flex: 1;
+    padding: $space-4 $space-3;
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+  }
+
+  &__nav-item {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    height: 40px;
+    padding-inline: $space-3;
+    border-radius: $radius-md;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $color-text-secondary;
+    transition:
+      background-color $transition-fast,
+      color $transition-fast;
+
+    &--active {
+      background-color: $color-primary-tint;
+      color: $color-primary;
+      font-weight: $font-weight-semibold;
+    }
+
+    &:hover:not(&--active) {
+      background-color: $color-surface-muted;
+      color: $color-text-main;
+    }
+  }
+
+  &__sidebar-foot {
+    padding: $space-3;
+    border-top: $border-width-thin solid $color-light-gray;
+    font-size: $font-size-xs;
+    color: $color-text-muted;
+  }
+
+  &__workspace {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__topbar {
+    position: sticky;
+    top: 0;
+    z-index: $z-sticky;
+    height: $header-height-admin;
+    padding-inline: $space-4;
+    background-color: $color-white;
+    border-bottom: $border-width-thin solid $color-light-gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-3;
+
+    @include respond-above($breakpoint-md) {
+      padding-inline: $space-6;
+    }
+  }
+
+  &__topbar-left {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+  }
+
+  &__mobile-trigger {
+    @include respond-above($breakpoint-lg) {
+      display: none;
+    }
+  }
+
+  &__collapse-trigger {
+    display: none;
+
+    @include respond-above($breakpoint-lg) {
+      display: inline-flex;
+    }
+  }
+
+  &__workspace-label {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $color-text-main;
+  }
+
+  &__content {
+    flex: 1;
+    padding-block: $space-6;
+  }
+}
+
+.nr-admin-layout__topbar-right {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  min-width: 0;
+}
+
+.nr-admin-layout__user {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+}
+
+@media (max-width: 767px) {
+  .nr-admin-layout__user {
+    display: none;
+  }
+}

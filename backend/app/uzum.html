@@ -1,0 +1,30 @@
+<!doctype html><html lang="uz"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Uzum · TISHOTKA2026 | NarxRadar</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f6f9f7;color:#183327;font:16px/1.5 system-ui}main{max-width:960px;margin:auto;padding:32px 20px}a{color:#08633f}h1{font-size:clamp(1.8rem,5vw,3rem);margin-bottom:0}h2{margin:0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}article{border:1px solid #dce6df;border-radius:18px;background:white;padding:22px}strong{font-size:2rem}button{background:#116846;color:white;font:inherit;border:0;border-radius:20px;padding:8px 18px;cursor:pointer}small{color:#486355}li{margin:.4em 0}#status{padding:12px 0}</style>
+<main><a href="/">← NarxRadar katalogi</a><h1>Elektr tiş çötkasi</h1><p>Uzum Market · TISHOTKA2026 · <a href="https://uzum.uz/uz/product/elektr-tish-chotkasi-3447114">Mahsulot sahifasi</a></p>
+<p>Uzum Seller API’dagi sotuv narxi. Karta aksiyasi va şaxsiy kuponlar xaridor narxini özgartirişi mumkin. Ölçamlar sotuvchi bergan tartibda: kenglik × uzunlik × balandlik.</p>
+<button id="refresh">Qayta tekşiriş</button><p id="status" role="status">Yuklanmoqda…</p><section></section></main>
+<script>
+const specs={oq:['Oq','113 × 292 × 53 mm · 15 g'],qora:['Qora','155 × 177 × 53 mm · 100 g']};
+const money=n=>new Intl.NumberFormat('ru-RU').format(n)+' söm';
+const when=s=>new Date(s).toLocaleString('ru-RU',{timeZone:'Asia/Tashkent'});
+const statusLine=document.querySelector('#status'),button=document.querySelector('button');
+function add(parent,tag,text){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+function render(data){
+ const panel=document.querySelector('section');panel.replaceChildren();
+ for(const [key,[name,spec]] of Object.entries(specs)){
+  const card=add(panel,'article','');add(card,'h2',name);add(card,'small',spec);
+  const rows=data.variants[key],now=rows[0],previous=rows[1];
+  add(card,'p',data.error?'Oxirgi yozilgan narx':'Sotuvchi narxi');add(card,'strong',now?money(now.price):'—');
+  if(previous){const delta=now.price-previous.price;add(card,'p','Oldingi narx: '+money(previous.price)+' · '+money(Math.abs(delta))+(delta<0?' pasaydi':' kötarildi')+' ('+(Math.abs(delta)*100/previous.price).toFixed(1)+'%)')}
+  if(now){const details=add(card,'details','');add(details,'summary','Narx tarixi');const log=add(details,'ul','');for(const row of rows)add(log,'li',when(row.time)+' · '+money(row.price))}
+ }
+}
+async function refresh(){
+ if(button.disabled)return;button.disabled=true;
+ try{const response=await fetch('/api/uzum/TISHOTKA2026',{cache:'no-store'});if(!response.ok)throw Error();
+ const data=await response.json();render(data);statusLine.textContent=[data.error,data.checked?'Oxirgi muvaffaqiyatli tekşiruv (Toşkent): '+when(data.checked):'Hali tasdiqlangan narx yöq.','Sahifa oçiq turganda har 60 soniyada yangilanadi.'].filter(Boolean).join(' ')}
+ catch{statusLine.textContent='Lokal server bilan aloqa uzildi. Körinib turgan narx eskirgan bölişi mumkin.'}
+ finally{button.disabled=false}
+}
+render({variants:{oq:[],qora:[]}});button.onclick=refresh;refresh();setInterval(refresh,60000);
+</script></html>

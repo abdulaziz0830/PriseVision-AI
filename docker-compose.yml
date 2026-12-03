@@ -1,0 +1,75 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: narxradar-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: narxradar
+      POSTGRES_USER: narxradar
+      POSTGRES_PASSWORD: narxradar
+    ports: ["5432:5432"]
+    volumes: ["narxradar_pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U narxradar -d narxradar"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+  redis:
+    image: redis:7-alpine
+    container_name: narxradar-redis
+    restart: unless-stopped
+    ports: ["6379:6379"]
+    volumes: ["narxradar_redisdata:/data"]
+  api:
+    build: ./backend
+    container_name: narxradar-api
+    restart: unless-stopped
+    env_file: ./backend/.env
+    environment:
+      DATABASE_URL: postgresql+psycopg://narxradar:narxradar@db:5432/narxradar
+      REDIS_URL: redis://redis:6379/0
+    ports: ["8000:8000"]
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_started }
+  worker:
+    build: ./backend
+    container_name: narxradar-worker
+    command: celery -A app.celery_app.celery worker --loglevel=info
+    env_file: ./backend/.env
+    environment:
+      DATABASE_URL: postgresql+psycopg://narxradar:narxradar@db:5432/narxradar
+      REDIS_URL: redis://redis:6379/0
+    depends_on: [api, redis]
+  beat:
+    build: ./backend
+    container_name: narxradar-beat
+    command: celery -A app.celery_app.celery beat --loglevel=info
+    env_file: ./backend/.env
+    environment:
+      DATABASE_URL: postgresql+psycopg://narxradar:narxradar@db:5432/narxradar
+      REDIS_URL: redis://redis:6379/0
+    depends_on: [api, redis]
+  public-web:
+    build:
+      context: ./frontend
+      dockerfile: public-web/Dockerfile
+      args:
+        VITE_API_URL: /api/v1
+    container_name: narxradar-public-web
+    restart: unless-stopped
+    ports: ["8080:80"]
+    depends_on: [api]
+  admin-web:
+    build:
+      context: ./frontend
+      dockerfile: admin-web/Dockerfile
+      args:
+        VITE_API_URL: /api/v1
+    container_name: narxradar-admin-web
+    restart: unless-stopped
+    ports: ["8081:80"]
+    depends_on: [api]
+volumes:
+  narxradar_pgdata:
+  narxradar_redisdata:

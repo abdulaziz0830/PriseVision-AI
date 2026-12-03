@@ -1,0 +1,37 @@
+@use 'index' as *;
+
+.nr-card {
+  background-color: $color-white;
+  border: $border-width-thin solid $color-light-gray;
+  border-radius: $radius-lg;
+  color: $color-text-main;
+
+  &--default {
+    box-shadow: $shadow-xs;
+  }
+
+  &--elevated {
+    box-shadow: $shadow-sm;
+  }
+
+  &--subtle {
+    background-color: $color-surface-subtle;
+    border-color: $color-soft-sage-muted;
+  }
+
+  &--pad-none {
+    padding: 0;
+  }
+
+  &--pad-sm {
+    padding: $space-4;
+  }
+
+  &--pad-md {
+    padding: $space-6;
+  }
+
+  &--pad-lg {
+    padding: $space-8;
+  }
+}

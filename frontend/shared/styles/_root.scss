@@ -1,0 +1,27 @@
+@use 'tokens' as *;
+
+:root {
+  color-scheme: light;
+
+  --nr-color-primary: #{$color-primary};
+  --nr-color-primary-hover: #{$color-primary-hover};
+  --nr-color-primary-tint: #{$color-primary-tint};
+  --nr-color-secondary: #{$color-secondary};
+  --nr-color-secondary-tint: #{$color-secondary-tint};
+  --nr-color-accent: #{$color-accent};
+  --nr-color-soft-sage: #{$color-soft-sage};
+  --nr-color-white: #{$color-white};
+  --nr-color-surface-subtle: #{$color-surface-subtle};
+  --nr-color-light-gray: #{$color-light-gray};
+  --nr-color-error: #{$color-error};
+  --nr-color-text-main: #{$color-text-main};
+  --nr-color-text-secondary: #{$color-text-secondary};
+  --nr-color-text-muted: #{$color-text-muted};
+
+  --nr-font-sans: #{$font-family-sans};
+  --nr-font-mono: #{$font-family-mono};
+
+  --nr-radius-sm: #{$radius-sm};
+  --nr-radius-md: #{$radius-md};
+  --nr-radius-lg: #{$radius-lg};
+}

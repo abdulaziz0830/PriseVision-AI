@@ -1,0 +1,108 @@
+@use 'index' as *;
+
+.nr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-2;
+  border-radius: $radius-md;
+  border: $border-width-thin solid transparent;
+  font-weight: $font-weight-semibold;
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast,
+    color $transition-fast,
+    box-shadow $transition-fast;
+  @include focus-ring;
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  &--sm {
+    height: 34px;
+    padding: 0 $space-3;
+    font-size: $font-size-xs;
+  }
+
+  &--md {
+    height: 40px;
+    padding: 0 $space-4;
+    font-size: $font-size-sm;
+  }
+
+  &--lg {
+    height: 46px;
+    padding: 0 $space-6;
+    font-size: $font-size-md;
+  }
+
+  &--full {
+    width: 100%;
+  }
+
+  &--primary {
+    background-color: $color-primary;
+    color: $color-white;
+    box-shadow: $shadow-xs;
+
+    &:hover:not(:disabled) {
+      background-color: $color-primary-hover;
+    }
+
+    &:active:not(:disabled) {
+      background-color: $color-primary-active;
+    }
+  }
+
+  &--secondary {
+    background-color: $color-secondary;
+    color: $color-white;
+    box-shadow: $shadow-xs;
+
+    &:hover:not(:disabled) {
+      background-color: $color-secondary-hover;
+    }
+  }
+
+  &--outline {
+    background-color: $color-white;
+    border-color: $color-light-gray;
+    color: $color-text-main;
+
+    &:hover:not(:disabled) {
+      border-color: $color-primary;
+      background-color: $color-primary-tint;
+      color: $color-primary;
+    }
+  }
+
+  &--ghost {
+    background-color: transparent;
+    color: $color-text-secondary;
+
+    &:hover:not(:disabled) {
+      background-color: $color-surface-muted;
+      color: $color-text-main;
+    }
+  }
+
+  &--danger {
+    background-color: $color-error;
+    color: $color-white;
+
+    &:hover:not(:disabled) {
+      background-color: $color-error-hover;
+    }
+  }
+
+  &__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+}

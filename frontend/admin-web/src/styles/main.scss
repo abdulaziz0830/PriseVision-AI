@@ -1,0 +1,13 @@
+@use 'root';
+@use 'reset';
+@use '../pages/AdminPages.scss';
+@use 'index' as *;
+
+.nr-sr-only {
+  @include visually-hidden;
+}
+
+.nr-mono {
+  font-family: $font-family-mono;
+  @include tabular-nums;
+}
